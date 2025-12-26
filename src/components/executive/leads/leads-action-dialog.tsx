@@ -544,7 +544,7 @@ export function LeadsActionDialog({
             Cancel
           </Button>
           <Button type='submit' form='lead-form' disabled={isSubmitting}>
-            {isSubmitting ? 'Saving...' : 'Save changes'}
+            {isSubmitting ? 'Saving...' : (isEdit ? 'Confirm' : 'Add Lead')}
           </Button>
         </DialogFooter>
       </DialogContent>
